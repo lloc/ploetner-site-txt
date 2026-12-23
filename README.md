@@ -14,7 +14,7 @@ so existing content stays.
 ## Requirements
 
 - WordPress **7.0+**
-- PHP **8.1+**
+- PHP **8.5+**
 
 ## How it works
 
@@ -81,7 +81,7 @@ Single sites work too: activate it like any plugin.
 ## Branching and releases
 
 Development happens on `dev` (the default branch). Features land via pull
-request into `dev`; CI (PHPCS, PHPStan, PHPUnit on PHP 8.1/8.2/8.3) runs on
+request into `dev`; CI (PHPCS, PHPStan, PHPUnit on PHP 8.5) runs on
 every pull request and on pushes to `dev`.
 
 On each push to `dev`, the **Build** job assembles the deployable plugin

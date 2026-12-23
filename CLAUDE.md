@@ -15,12 +15,12 @@ composer phpcs              # WordPress Coding Standards (phpcs.xml.dist); compo
 composer phpstan            # static analysis (phpstan.neon.dist)
 composer phpunit            # unit tests (tests/Unit, Brain Monkey style stubs in tests/Stubs)
 composer build              # deployable tree via bin/git-release.sh (prod deps, .distignore)
-npx wp-env start            # local WordPress from .wp-env.json (PHP 8.1, WP_DEBUG on)
+npx wp-env start            # local WordPress from .wp-env.json (PHP 8.5, WP_DEBUG on)
 ```
 
 ## Conventions
 
-- PHP **8.1+**, WordPress **7.0+**. Blocks are PHP-only and registered via `supports.autoRegister` (no JS build step).
+- PHP **8.5+**, WordPress **7.0+**. Blocks are PHP-only and registered via `supports.autoRegister` (no JS build step).
 - PSR-4 autoloading, namespace `lloc\PloetnerSiteTxt\` in `src/`. Keep classes small, one responsibility each.
 - Everything must work per site in a multisite network: no single-site assumptions for options, CPTs or cron.
 - All user-facing strings translatable with the plugin text domain; translations live in `languages/`.
@@ -30,7 +30,7 @@ npx wp-env start            # local WordPress from .wp-env.json (PHP 8.1, WP_DEB
 
 - **`dev` is the source branch** and the target of every PR. Feature branches: `feature/<name>` or `fix/<name>`, merged into `dev`.
 - **`main` is generated.** `.github/workflows/pipeline.yml` assembles the deployable tree on every push to `dev` and force-pushes it to `main` as a single commit. Never commit to `main` by hand.
-- CI runs PHPCS, PHPStan and PHPUnit on PHP 8.1, 8.2 and 8.3.
+- CI runs PHPCS, PHPStan and PHPUnit on PHP 8.5, the version on the VPS.
 - Releases: push a version tag (e.g. `v1.2.0`); `release.yml` builds the plugin zip.
 
 ## Ploetner family context
