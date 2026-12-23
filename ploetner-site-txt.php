@@ -5,7 +5,7 @@
  * Description:       Serves per-site text files in multisite and multi-network installs: llms.txt (from a text field, or generated from the site) and /.well-known/security.txt (RFC 9116), both under Settings, Reading.
  * Version:           2.0.0
  * Requires at least: 7.0
- * Requires PHP:      8.1
+ * Requires PHP:      8.5
  * Network:           true
  * Author:            Dennis Ploetner
  * Author URI:        https://ploetner.dev
